@@ -2,6 +2,9 @@
 const EPS={"1": "ZOta4FBnQkc", "2": "8YHcky0zF3U", "3": "dhPf872h4sY", "4": "bWL_-I-knp4", "5": "rZfA7jFgEvg", "6": "q7aQqv8ymwU", "7": "Dmzv0BFFFfA", "8": "Twgk3YkpAvE", "9": "nOyik-0bw4I", "10": "O8C-8H7cp5o", "11": "j6q9KcbWd_g", "12": "NN1HsSduOq4", "13": "6RNj-stRzq8", "14": "fArq4-8OlnQ", "15": "YZGijlhUKns", "16": "71dwnH9hf8g", "17": "YAhpoAurjsc", "18": "6ROgLotUWl0", "19": "zlGmzj-ce_Y", "20": "qFKJOQIFCUo", "21": "0rGgdN0xRzE", "22": "rQUlCCTdA4U", "23": "0VLJefENak0", "24": "UA6afiU13yU", "25": "yo61x0S_MF8", "26": "CQPO66rARG4", "27": "atCJqRsQb-s", "28": "jBr539_rLms", "29": "kvtpQtTjvH4", "30": "HzM8Dj-Bhok"};
 const CLIPS=[["الإعلان الثاني للحلقة 30 مترجم", "ترجمة فصحى كاملة: أراس أخوك", "https://drive.google.com/drive/folders/1k7D9BFLYFkR21gzrEsIXX-HtDwVNH15R", "assets/clips/c1.jpg"], ["تحدي ترتيب الأكل مع الطاقم 1", "الطاقم كله يقيّم الأكل من 1 إلى 10", "https://drive.google.com/drive/folders/1a1-LZW6xiwz4Px1DlNx8nsw2p8lT6HCc", "assets/clips/c2.jpg"], ["تحدي ترتيب الأكل مع الطاقم 2", "المانتي والتشي كفتة والحكم النهائي", "https://drive.google.com/drive/folders/1a1-LZW6xiwz4Px1DlNx8nsw2p8lT6HCc", "assets/clips/c3.jpg"], ["عيد ميلاد سيلا مع الطاقم", "احتفال الطاقم كله بسيلا", "https://drive.google.com/drive/folders/1a1-LZW6xiwz4Px1DlNx8nsw2p8lT6HCc", "assets/clips/c4.jpg"], ["الطاقم يغني في السيارة", "غناء وضحك جماعي في الكواليس", "https://drive.google.com/drive/folders/1a1-LZW6xiwz4Px1DlNx8nsw2p8lT6HCc", "assets/clips/c5.jpg"], ["مقلب السحر وانتقام ليلى", "مقابلة جيرين أيرك مترجمة بالكامل", "https://drive.google.com/drive/folders/1ue9mXFwASsSPkdv3TZKKJs66okht93A7", "assets/clips/c6.jpg"], ["أسئلة سريعة مع تيومان", "مقابلة آتا ياشات مترجمة", "https://drive.google.com/drive/folders/1ue9mXFwASsSPkdv3TZKKJs66okht93A7", "assets/clips/c7.jpg"]];
 const EMBED={"1": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e01/?serv=0", "2": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e02/?serv=0", "3": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e03/?serv=0", "4": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e04/?serv=0", "5": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e05/?serv=0", "6": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e06/?serv=0", "7": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e07/?serv=0", "8": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e08/?serv=0", "9": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e09/?serv=0", "10": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e10/?serv=0", "11": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e11/?serv=0", "12": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e12/?serv=0", "13": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e13/?serv=0", "14": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e14/?serv=0", "15": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e15/?serv=0", "16": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e16/?serv=0", "17": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e17/?serv=0", "18": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e18/?serv=0", "19": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e19/?serv=0", "20": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e20/?serv=0", "21": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e21/?serv=0", "22": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e22/?serv=0", "23": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e23/?serv=0", "24": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e24/?serv=0", "25": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e25/?serv=0", "26": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e26/?serv=0", "27": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e27/?serv=0", "28": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e28/?serv=0", "29": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e29/?serv=0"};
+const SERIES=(window.SERIES&&(window.SERIES.episodes||window.SERIES))||[];
+const DUB={};SERIES.forEach(function(e){if(e&&e.number!=null)DUB[Number(e.number)]=e});
+const DUB_MAX=148;
 const SOURCES=(window.SOURCES||{});
 function sourcesFor(n){
   if(SOURCES[n]&&SOURCES[n].length) return SOURCES[n];
@@ -18,6 +21,53 @@ function setServer(i){
   document.getElementById('epPlayer').innerHTML=playerFrame(list[i].url,curEp);
   document.getElementById('epFallback').innerHTML='<span>المشغّل مش فاتح عندك؟ <a href="'+list[i].url+'" target="_blank" rel="noopener noreferrer">افتح الحلقة '+curEp+' في تاب جديد</a></span>';
 }
+
+function dubServers(n){
+ const e=DUB[n];if(!e||!e.servers)return [];
+ return e.servers.filter(function(s){return s&&s.embed&&s.frameable!==false&&(s.status===undefined||s.status==='ok')})
+  .map(function(s){return {label:s.name,url:s.embed}});
+}
+function renderDub(){
+ let h='';
+ for(let i=1;i<=DUB_MAX;i++){
+  const list=dubServers(i),out=list.length===0;
+  h+='<div class="card glass dubcard'+(out?' out':'')+'" data-dub="'+i+'" role="button" tabindex="0">'+
+     (i<=30?'<img class="bg" src="'+posterSm(i)+'" alt="بوستر الحلقة '+i+'" loading="lazy">':'')+
+     '<div class="num">'+i+'</div><b>الحلقة '+i+'</b><p>'+(out?'لسه منزلتش':list.length+' سيرفر')+'</p></div>';
+ }
+ document.getElementById('dubGrid').innerHTML=h;
+}
+renderDub();
+let curDub=1;
+function openDub(n){
+ if(n<1||n>DUB_MAX)return;
+ curDub=n;show('dubPage');
+ document.getElementById('dubTitle').textContent='الحلقة '+n+' — المدبلجة';
+ document.getElementById('dubPrev').style.visibility=n>1?'visible':'hidden';
+ document.getElementById('dubNext').style.visibility=n<DUB_MAX?'visible':'hidden';
+ const list=dubServers(n),sw=document.getElementById('dubServers'),pw=document.getElementById('dubPlayer'),no=document.getElementById('dubNotOut'),fb=document.getElementById('dubFallback');
+ document.getElementById('dubNotOutNum').textContent=n;
+ if(list.length){
+  sw.innerHTML=list.map(function(x,i){return '<button data-dubsrv="'+i+'"'+(i===0?' class="on"':'')+'>'+x.label+'</button>'}).join('');
+  sw.classList.remove('hidden');
+  pw.innerHTML=playerFrame(list[0].url,n);
+  no.classList.add('hidden');
+  fb.innerHTML='<span>المشغّل مش فاتح عندك؟ <a href="'+list[0].url+'" target="_blank" rel="noopener noreferrer">افتح الحلقة '+n+' في تاب جديد</a></span>';
+ }else{
+  sw.classList.add('hidden');sw.innerHTML='';
+  pw.innerHTML='';
+  no.classList.remove('hidden');
+  fb.innerHTML='';
+ }
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+function setDubServer(i){
+ const list=dubServers(curDub);if(!list[i])return;
+ document.querySelectorAll('#dubServers button').forEach(function(b,k){b.classList.toggle('on',k===i)});
+ document.getElementById('dubPlayer').innerHTML=playerFrame(list[i].url,curDub);
+ document.getElementById('dubFallback').innerHTML='<span>المشغّل مش فاتح عندك؟ <a href="'+list[i].url+'" target="_blank" rel="noopener noreferrer">افتح الحلقة '+curDub+' في تاب جديد</a></span>';
+}
+
 let curEp=30;
 function clipCard(c){return `<div class="clip glass"><img src="${c[3]}" alt="${c[0]}" loading="lazy"><div class="play">▶</div><div class="tag">أسرار بودروم</div><div class="in"><h3>${c[0]}</h3><p>${c[1]}</p><a class="btn" href="https://www.facebook.com/daha17ar" target="_blank" rel="noopener noreferrer">شاهد المقطع على صفحتنا</a></div></div>`}
 document.getElementById('clipGrid').innerHTML=CLIPS.map(clipCard).join('');
@@ -65,7 +115,7 @@ function copyCaption(){
  if(navigator.clipboard)navigator.clipboard.writeText(t);alert('اتنسخ الكابشن');
 }
 function show(id,btn){
- ['home','eps','clips','more','epPage'].forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id));
+ ['home','eps','dub','dubPage','clips','more','epPage'].forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id));
  document.body.classList.remove('nav-open');if(btn){document.querySelectorAll('nav button').forEach(b=>b.classList.remove('on'));btn.classList.add('on')}
 }
 const target=new Date('2026-12-20T19:00:00+02:00');
@@ -75,8 +125,10 @@ function tick(){let d=Math.max(0,target-new Date());let s=Math.floor(d/1000);
 tick();setInterval(tick,1000);
 
 document.addEventListener('click',function(e){
-  var el=e.target.closest?e.target.closest('[data-act],[data-show],[data-ep],[data-srv]'):null;
+  var el=e.target.closest?e.target.closest('[data-act],[data-show],[data-ep],[data-srv],[data-dub],[data-dubsrv]'):null;
   if(!el) return;
+  if(el.dataset.dub!==undefined){ openDub(Number(el.dataset.dub)); return; }
+  if(el.dataset.dubsrv!==undefined){ setDubServer(Number(el.dataset.dubsrv)); return; }
   if(el.dataset.ep!==undefined){ openEp(Number(el.dataset.ep)); return; }
   if(el.dataset.srv!==undefined){ setServer(Number(el.dataset.srv)); return; }
   if(el.dataset.show!==undefined){ show(el.dataset.show, el.closest('nav')?el:null); return; }
@@ -86,6 +138,8 @@ document.addEventListener('click',function(e){
   else if(a==='copy-caption'){ copyCaption(); }
   else if(a==='prev-ep'){ openEp(curEp-1); }
   else if(a==='next-ep'){ openEp(curEp+1); }
+  else if(a==='dub-prev'){ openDub(curDub-1); }
+  else if(a==='dub-next'){ openDub(curDub+1); }
 });
 document.addEventListener('keydown',function(e){
   if(e.key!=='Enter'&&e.key!==' ') return;
