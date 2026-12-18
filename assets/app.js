@@ -22,6 +22,15 @@ function setServer(i){
   document.getElementById('epFallback').innerHTML='<span>المشغّل مش فاتح عندك؟ <a href="'+list[i].url+'" target="_blank" rel="noopener noreferrer">افتح الحلقة '+curEp+' في تاب جديد</a></span>';
 }
 
+function dlUrl(u){
+ const m=/vidsonic\.net\/e\/([A-Za-z0-9]+)/.exec(u||'');
+ return m?'https://vidsonic.net/d/'+m[1]:'';
+}
+function renderDl(n,url){
+ const d=document.getElementById('dubDownload');const h=dlUrl(url);
+ if(h){d.innerHTML='<a class="btn dlbtn" href="'+h+'" target="_blank" rel="noopener noreferrer">تحميل الحلقة '+n+'</a>';d.classList.remove('hidden');}
+ else{d.innerHTML='';d.classList.add('hidden');}
+}
 function dubServers(n){
  const e=DUB[n];if(!e||!e.servers)return [];
  return e.servers.filter(function(s){return s&&s.embed&&s.frameable!==false&&(s.status===undefined||s.status==='ok')})
@@ -53,11 +62,13 @@ function openDub(n){
   pw.classList.remove('hidden');
   pw.innerHTML=playerFrame(list[0].url,n);
   no.classList.add('hidden');
+  renderDl(n,list[0].url);
   fb.innerHTML='<span>المشغّل مش فاتح عندك؟ <a href="'+list[0].url+'" target="_blank" rel="noopener noreferrer">افتح الحلقة '+n+' في تاب جديد</a></span>';
  }else{
   sw.classList.add('hidden');sw.innerHTML='';
   pw.innerHTML='';pw.classList.add('hidden');
   no.classList.remove('hidden');
+  renderDl(n,'');
   fb.innerHTML='';
  }
  window.scrollTo({top:0,behavior:'smooth'});
