@@ -49,6 +49,21 @@ function renderDub(){
 }
 renderDub();
 let curDub=1;
+
+let loadSlow=null;
+function clearLoadHint(){clearTimeout(loadSlow);loadSlow=null;const el=document.getElementById('dubLoad');if(el)el.classList.add('hidden');const sw=document.getElementById('dubServers');if(sw)sw.querySelectorAll('button').forEach(function(b){b.classList.remove('hint')});}
+function startLoadHint(){
+ clearLoadHint();
+ const el=document.getElementById('dubLoad');if(!el)return;
+ el.textContent='الحلقة بتتحمّل…';el.classList.remove('hidden');el.classList.remove('slow');
+ loadSlow=setTimeout(function(){
+  if(el.classList.contains('hidden'))return;
+  el.textContent='السيرفر بطيء… جرّب السيرفر التاني';
+  el.classList.add('slow');
+  const sw=document.getElementById('dubServers');
+  if(sw){const b=sw.querySelectorAll('button');if(b.length>1)b[1].classList.add('hint');}
+ },30000);
+}
 function openDub(n){
  if(n<1||n>DUB_MAX)return;
  curDub=n;show('dubPage');
@@ -62,12 +77,15 @@ function openDub(n){
   sw.classList.remove('hidden');
   pw.classList.remove('hidden');
   pw.innerHTML=playerFrame(list[0].url,n);
+  pw.onpointerdown=clearLoadHint;
+  startLoadHint();
   no.classList.add('hidden');
   renderDl(n,list[0].url);
   fb.innerHTML='<span>المشغّل مش فاتح عندك؟ <a href="'+list[0].url+'" target="_blank" rel="noopener noreferrer">افتح الحلقة '+n+' في تاب جديد</a></span>';
  }else{
   sw.classList.add('hidden');sw.innerHTML='';
   pw.innerHTML='';pw.classList.add('hidden');
+  clearLoadHint();
   no.classList.remove('hidden');
   renderDl(n,'');
   fb.innerHTML='';
@@ -78,6 +96,7 @@ function setDubServer(i){
  const list=dubServers(curDub);if(!list[i])return;
  document.querySelectorAll('#dubServers button').forEach(function(b,k){b.classList.toggle('on',k===i)});
  document.getElementById('dubPlayer').innerHTML=playerFrame(list[i].url,curDub);
+ startLoadHint();
  document.getElementById('dubFallback').innerHTML='<span>المشغّل مش فاتح عندك؟ <a href="'+list[i].url+'" target="_blank" rel="noopener noreferrer">افتح الحلقة '+curDub+' في تاب جديد</a></span>';
 }
 
