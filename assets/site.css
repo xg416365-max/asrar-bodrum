@@ -231,3 +231,5 @@ nav button{transition:.2s}nav button:hover{transform:translateX(-4px)}
 .notout{margin:14px 0;padding:18px;text-align:center;line-height:1.8;font-size:16px}
 .pager{display:flex;gap:10px;margin:18px 0}
 .u-mb14{margin-bottom:14px}
+.dlrow{margin:14px 0}
+.dlbtn{display:inline-block;background:linear-gradient(135deg,#d4af37,#f0d97a);color:#1b1503;font-weight:800;border-radius:12px;padding:13px 20px;text-decoration:none}
