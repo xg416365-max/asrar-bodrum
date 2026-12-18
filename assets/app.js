@@ -40,8 +40,9 @@ function renderDub(){
  let h='';
  for(let i=1;i<=DUB_MAX;i++){
   const list=dubServers(i),out=list.length===0;
+  const art = i<=30 ? posterSm(i) : ('assets/clips/c'+(1+((i-1)%7))+'.jpg');
   h+='<div class="card glass dubcard'+(out?' out':'')+'" data-dub="'+i+'" role="button" tabindex="0">'+
-     (i<=30?'<img class="bg" src="'+posterSm(i)+'" alt="بوستر الحلقة '+i+'" loading="lazy">':'')+
+     '<img class="bg'+(i<=30?'':' dim')+'" src="'+art+'" alt="الحلقة '+i+'" loading="lazy" decoding="async">'+
      '<div class="num">'+i+'</div><b>الحلقة '+i+'</b><p>'+(out?'لسه منزلتش':list.length+' سيرفر')+'</p></div>';
  }
  document.getElementById('dubGrid').innerHTML=h;
