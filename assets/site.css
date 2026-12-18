@@ -216,3 +216,8 @@ nav button{transition:.2s}nav button:hover{transform:translateX(-4px)}
 .pfnote{font-size:14px;color:#cfd6e4;margin:10px 2px 0;line-height:1.8}
 .pfnote a{color:#e8c87e;font-weight:900}
 .pfsub{font-size:20px;margin:24px 0 10px}
+
+/* episode server switcher */
+.servers{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 0}
+.servers button{font-family:Cairo;font-weight:900;font-size:14px;padding:9px 16px;border-radius:999px;cursor:pointer;border:1px solid rgba(232,200,126,.45);background:rgba(255,255,255,.08);color:#f7edd7}
+.servers button.on{background:linear-gradient(135deg,#f0d48a,#c99b45);color:#071226;border-color:transparent}
