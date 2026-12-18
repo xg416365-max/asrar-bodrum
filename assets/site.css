@@ -233,3 +233,7 @@ nav button{transition:.2s}nav button:hover{transform:translateX(-4px)}
 .u-mb14{margin-bottom:14px}
 .dlrow{margin:14px 0}
 .dlbtn{display:inline-block;background:linear-gradient(135deg,#d4af37,#f0d97a);color:#1b1503;font-weight:800;border-radius:12px;padding:13px 20px;text-decoration:none}
+
+/* v8: dubbed cards without an official poster get a dimmed still, so the grid never shows blank tiles */
+.dubcard img.bg.dim{opacity:.38;filter:grayscale(.45) contrast(1.05)}
+.dubcard.out img.bg.dim{opacity:.22}
