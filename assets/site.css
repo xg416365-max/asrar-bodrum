@@ -237,3 +237,9 @@ nav button{transition:.2s}nav button:hover{transform:translateX(-4px)}
 /* v8: dubbed cards without an official poster get a dimmed still, so the grid never shows blank tiles */
 .dubcard img.bg.dim{opacity:.30;filter:grayscale(.35) contrast(1.02);object-position:center 35%}
 .dubcard.out img.bg.dim{opacity:.16}
+
+/* v11: loading line under the dubbed player */
+.dubload{margin:10px 0 0;font-size:14px;color:#c9d2e2;text-align:center}
+.dubload.slow{color:#e8c87e}
+#dubServers button.hint{box-shadow:0 0 0 2px #e8c87e inset;animation:dlpulse 1.6s ease-in-out infinite}
+@keyframes dlpulse{0%,100%{opacity:1}50%{opacity:.55}}
