@@ -76,7 +76,7 @@ document.getElementById('homeClips').innerHTML=CLIPS.slice(0,4).map(clipCard).jo
 document.getElementById('epClips').innerHTML=CLIPS.slice(0,3).map(clipCard).join('');
 const POSTERS={"1": "assets/posters/1.jpg", "2": "assets/posters/2.jpg", "3": "assets/posters/3.jpg", "4": "assets/posters/4.jpg", "5": "assets/posters/5.jpg", "6": "assets/posters/6.jpg", "7": "assets/posters/7.jpg", "8": "assets/posters/8.jpg", "9": "assets/posters/9.jpg", "10": "assets/posters/10.jpg", "11": "assets/posters/11.jpg", "12": "assets/posters/12.jpg", "13": "assets/posters/13.jpg", "14": "assets/posters/14.jpg", "15": "assets/posters/15.jpg", "16": "assets/posters/16.jpg", "17": "assets/posters/17.jpg", "18": "assets/posters/18.jpg", "19": "assets/posters/19.jpg", "20": "assets/posters/20.jpg", "21": "assets/posters/21.jpg", "22": "assets/posters/22.jpg", "23": "assets/posters/23.jpg", "24": "assets/posters/24.jpg", "25": "assets/posters/25.jpg", "26": "assets/posters/26.jpg", "27": "assets/posters/27.jpg", "28": "assets/posters/28.jpg", "29": "assets/posters/29.jpg", "30": "assets/posters/30.jpg"};
 function poster(n){return POSTERS[n]}
-function posterSm(n){return 'assets/posters/sm/'+n+'.jpg'}
+function posterSm(n){return 'assets/posters/'+n+'.jpg'}
 function renderEps(){
  const q=document.getElementById('q').value.trim();let h='';
  for(let i=1;i<=30;i++){if(q&&!String(i).includes(q))continue;
