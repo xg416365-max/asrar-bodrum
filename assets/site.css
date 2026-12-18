@@ -221,3 +221,13 @@ nav button{transition:.2s}nav button:hover{transform:translateX(-4px)}
 .servers{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 0}
 .servers button{font-family:Cairo;font-weight:900;font-size:14px;padding:9px 16px;border-radius:999px;cursor:pointer;border:1px solid rgba(232,200,126,.45);background:rgba(255,255,255,.08);color:#f7edd7}
 .servers button.on{background:linear-gradient(135deg,#f0d48a,#c99b45);color:#071226;border-color:transparent}
+
+/* --- sections + dubbed episodes --- */
+.tabs2{display:flex;gap:8px;margin:0 0 14px}
+.tabs2 button{flex:1;padding:12px 10px;border-radius:12px;border:1px solid rgba(212,175,55,.35);background:rgba(255,255,255,.04);color:#f5efe0;font:inherit;font-weight:700}
+.tabs2 button.on{background:linear-gradient(135deg,#d4af37,#f0d97a);color:#1b1503;border-color:transparent}
+.dubcard.out{opacity:.55}
+.dubcard.out p{color:#d4af37}
+.notout{margin:14px 0;padding:18px;text-align:center;line-height:1.8;font-size:16px}
+.pager{display:flex;gap:10px;margin:18px 0}
+.u-mb14{margin-bottom:14px}
