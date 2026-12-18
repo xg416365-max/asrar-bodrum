@@ -1,0 +1,105 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; frame-src https://www.youtube.com https://w.anaplayer.online; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أسرار بودروم | ما زلت في 17</title><link rel="icon" href="assets/logo.jpg">
+
+
+
+
+
+
+
+<link rel="stylesheet" href="assets/site.css"></head><body>
+<div class="aurora"></div>
+<button class="burger" aria-label="القائمة" data-act="menu-toggle"><div><span></span><span></span><span></span></div></button>
+<div class="scrim" data-act="menu-close"></div>
+<header class="glass">
+<img class="logo" src="assets/logo.jpg" alt="شعار أسرار بودروم">
+<div><h1>أسرار بودروم</h1><small>ما زلت في 17 • صفحة معجبين غير رسمية</small></div>
+<nav>
+<button class="on" data-show="home">الرئيسية</button>
+<button data-show="eps">الحلقات</button>
+<button data-show="clips">مقاطعنا</button>
+<button data-show="more">النظريات والمواعيد</button>
+<a class="fbbtn" href="https://www.facebook.com/daha17ar" target="_blank" rel="noopener noreferrer">صفحتنا على فيسبوك</a>
+</nav></header>
+<main>
+<div id="home">
+<div class="hero glass"><div>
+<h2>ما زلت في 17</h2>
+<p>كواليس ومقابلات مترجمة، إعلانات الحلقات، نظريات وتحليلات، ومواعيد العرض أولًا بأول.</p>
+<p class="u-mt12 u-gold">الحلقة 30 — الأحد 20 ديسمبر، 7 مساءً القاهرة، 8 مساءً السعودية</p>
+<div class="count" id="count"></div>
+</div></div>
+<section><h2>إعلان الحلقة 30 الرسمي</h2>
+<div class="player"><iframe src="https://www.youtube.com/embed/HzM8Dj-Bhok" title="إعلان الحلقة 30" loading="lazy" sandbox="allow-scripts allow-same-origin allow-presentation" allow="encrypted-media; picture-in-picture; fullscreen"></iframe></div></section>
+<section><h2>أحدث مقاطعنا الحقيقية</h2><div class="grid" id="homeClips"></div></section>
+<section><div class="fb glass">
+<img src="assets/logo.jpg" alt="أسرار بودروم">
+<h2>ما زلت في 17 - اسرار بودروم</h2>
+<p>صفحتنا على فيسبوك هي بيت كل محبي المسلسل بالعربي: كواليس ومقابلات مترجمة ترجمة كاملة، إعلانات الحلقات فور صدورها، ملخصات وتحليلات ونظريات خاصة بنا، وأخبار أبطال العمل. تابعنا ليصلك كل جديد أولًا بأول.</p>
+<div class="stats"><div><b>+1000</b>متابع</div><div><b>30</b>حلقة نتابعها</div><div><b>يوميًا</b>مقاطع مترجمة</div></div>
+<a class="bigfb" href="https://www.facebook.com/daha17ar" target="_blank" rel="noopener noreferrer">تابع صفحتنا على فيسبوك</a>
+<p class="u-mt14 u-ltr u-dim">facebook.com/daha17ar</p>
+</div></section>
+</div>
+
+<div id="eps" class="hidden"><section><h2>كل الحلقات — بوستر كل حلقة الحقيقي</h2>
+<input id="q" placeholder="ابحث برقم الحلقة..." aria-label="ابحث برقم الحلقة">
+<div class="grid" id="epGrid"></div></section></div>
+
+<div id="epPage" class="hidden">
+<button class="btn" data-show="eps">رجوع للحلقات</button>
+<section>
+<div class="epHero glass"><img id="epPoster" alt=""><div>
+<div class="num" id="epNum"></div>
+<h2 id="epTitle" class="u-fs34"></h2>
+<p class="u-gold">إعلان الحلقة الرسمي من Kanal D</p>
+</div></div>
+<div class="player" id="epPlayer"></div>
+<p class="pfnote" id="epFallback"></p>
+<div class="meta">
+<div><b id="mEp"></b>رقم الحلقة</div>
+<div><b>الأحد</b>يوم العرض</div>
+<div><b>7 مساءً</b>بتوقيت القاهرة</div>
+<div><b>8 مساءً</b>السعودية وتركيا</div>
+</div>
+<h3 class="pfsub">إعلان الحلقة الرسمي</h3>
+<div class="player" id="epTrailer"></div>
+<div class="glass u-pad24">
+<h3 class="u-mb10">عن هذه الحلقة</h3>
+<p id="epInfo"></p>
+<a class="btn" href="https://www.kanald.com.tr/daha-17" target="_blank" rel="noopener noreferrer">المصدر الرسمي على Kanal D</a>
+<button class="btn" data-act="copy-caption">نسخ كابشن اكتب تم</button>
+<a class="btn" href="https://www.facebook.com/daha17ar" target="_blank" rel="noopener noreferrer">ناقش الحلقة على صفحتنا</a>
+<div class="pager">
+<button class="btn" id="prevEp" data-act="prev-ep">الحلقة السابقة</button>
+<button class="btn" id="nextEp" data-act="next-ep">الحلقة التالية</button>
+</div>
+</div>
+<h2 class="u-mt30">مقاطعنا المترجمة</h2>
+<div class="grid" id="epClips"></div>
+</section></div>
+
+<div id="clips" class="hidden"><section><h2>مقاطعنا الحقيقية على الصفحة</h2>
+<div class="grid" id="clipGrid"></div></section></div>
+
+<div id="more" class="hidden">
+<section><h2>مواعيد العرض</h2><div class="glass u-pad24">
+<p>حلقة جديدة كل يوم أحد على Kanal D: <b>7 مساءً بتوقيت القاهرة</b> و<b>8 مساءً بتوقيت السعودية وتركيا</b>.</p>
+<p class="u-mt10">الحلقة القادمة: <b>الحلقة 30 — الأحد 20 ديسمبر</b>.</p></div></section>
+<section><h2>نظرياتنا</h2><div class="grid">
+<div class="clip glass"><div class="in"><h3>من قتل سرحات؟</h3><p>تعليق السارق عن اليد اليسرى، وهل آغور هو القاتل الحقيقي؟</p></div></div>
+<div class="clip glass"><div class="in"><h3>تيومان هو دمير</h3><p>السر الذي أخفاه هاكان وتلاعب بسببه بنتيجة الحمض النووي.</p></div></div>
+<div class="clip glass"><div class="in"><h3>مفتاح شبنم</h3><p>ما الذي تركته شبنم لتيومان في إعلان الحلقة 30؟</p></div></div>
+</div></section>
+<section><h2>عن الموقع</h2><div class="glass u-pad24">
+<p>أسرار بودروم موقع معجبين عربي غير رسمي بمسلسل ما زلت في 17، يجمع مقاطعنا المترجمة وإعلانات الحلقات الرسمية والنظريات والمواعيد في مكان واحد فخم وسهل.</p>
+<a class="btn" href="https://www.facebook.com/daha17ar" target="_blank" rel="noopener noreferrer">صفحتنا على فيسبوك</a>
+</div></section>
+</div>
+</main>
+<footer>أسرار بودروم — صفحة وموقع معجبين غير رسميين بمسلسل ما زلت في 17. جميع الحقوق لأصحابها.<br>
+<a href="https://www.facebook.com/daha17ar" target="_blank" rel="noopener noreferrer" class="u-gold">facebook.com/daha17ar</a></footer>
+<script src="assets/app.js"></script>
+<script src="assets/reveal.js"></script>
+</body></html>
