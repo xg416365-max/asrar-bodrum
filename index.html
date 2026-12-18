@@ -18,6 +18,7 @@
 <nav>
 <button class="on" data-show="home">الرئيسية</button>
 <button data-show="eps">الحلقات</button>
+<button data-show="dub">المدبلجة</button>
 <button data-show="clips">مقاطعنا</button>
 <button data-show="more">النظريات والمواعيد</button>
 <a class="fbbtn" href="https://www.facebook.com/daha17ar" target="_blank" rel="noopener noreferrer">صفحتنا على فيسبوك</a>
@@ -43,9 +44,26 @@
 </div></section>
 </div>
 
-<div id="eps" class="hidden"><section><h2>كل الحلقات — بوستر كل حلقة الحقيقي</h2>
+<div id="eps" class="hidden"><section><div class="tabs2"><button class="on" data-show="eps">المترجمة</button><button data-show="dub">المدبلجة</button></div><h2>كل الحلقات — بوستر كل حلقة الحقيقي</h2>
 <input id="q" placeholder="ابحث برقم الحلقة..." aria-label="ابحث برقم الحلقة">
 <div class="grid" id="epGrid"></div></section></div>
+
+<div id="dub" class="hidden"><section>
+<div class="tabs2"><button data-show="eps">المترجمة</button><button class="on" data-show="dub">المدبلجة</button></div>
+<h2>المدبلجة — الحلقات 1 إلى 148</h2>
+<p class="u-gold">كل حلقة فيها أكثر من سيرفر. لو سيرفر مش فاتح عندك، جرّب اللي بعده.</p>
+<div class="grid" id="dubGrid"></div></section></div>
+
+<div id="dubPage" class="hidden">
+<button class="btn u-mb14" data-show="dub">رجوع لكل حلقات المدبلجة</button>
+<h2 id="dubTitle" class="u-fs34"></h2>
+<p class="u-gold">مدبلجة بالعربية</p>
+<div class="servers hidden" id="dubServers"></div>
+<div class="player" id="dubPlayer"></div>
+<p class="pfnote" id="dubFallback"></p>
+<div class="glass notout hidden" id="dubNotOut">الحلقة <b id="dubNotOutNum"></b> لسه منزلتش — هنضيفها هنا أول ما تنزل.</div>
+<div class="pager"><button class="btn" id="dubPrev" data-act="dub-prev">الحلقة السابقة</button><button class="btn" id="dubNext" data-act="dub-next">الحلقة التالية</button></div>
+</div>
 
 <div id="epPage" class="hidden">
 <button class="btn" data-show="eps">رجوع للحلقات</button>
