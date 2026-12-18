@@ -50,12 +50,13 @@ function openDub(n){
  if(list.length){
   sw.innerHTML=list.map(function(x,i){return '<button data-dubsrv="'+i+'"'+(i===0?' class="on"':'')+'>'+x.label+'</button>'}).join('');
   sw.classList.remove('hidden');
+  pw.classList.remove('hidden');
   pw.innerHTML=playerFrame(list[0].url,n);
   no.classList.add('hidden');
   fb.innerHTML='<span>المشغّل مش فاتح عندك؟ <a href="'+list[0].url+'" target="_blank" rel="noopener noreferrer">افتح الحلقة '+n+' في تاب جديد</a></span>';
  }else{
   sw.classList.add('hidden');sw.innerHTML='';
-  pw.innerHTML='';
+  pw.innerHTML='';pw.classList.add('hidden');
   no.classList.remove('hidden');
   fb.innerHTML='';
  }
