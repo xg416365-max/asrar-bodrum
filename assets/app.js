@@ -1,7 +1,7 @@
 
 const EPS={"1": "ZOta4FBnQkc", "2": "8YHcky0zF3U", "3": "dhPf872h4sY", "4": "bWL_-I-knp4", "5": "rZfA7jFgEvg", "6": "q7aQqv8ymwU", "7": "Dmzv0BFFFfA", "8": "Twgk3YkpAvE", "9": "nOyik-0bw4I", "10": "O8C-8H7cp5o", "11": "j6q9KcbWd_g", "12": "NN1HsSduOq4", "13": "6RNj-stRzq8", "14": "fArq4-8OlnQ", "15": "YZGijlhUKns", "16": "71dwnH9hf8g", "17": "YAhpoAurjsc", "18": "6ROgLotUWl0", "19": "zlGmzj-ce_Y", "20": "qFKJOQIFCUo", "21": "0rGgdN0xRzE", "22": "rQUlCCTdA4U", "23": "0VLJefENak0", "24": "UA6afiU13yU", "25": "yo61x0S_MF8", "26": "CQPO66rARG4", "27": "atCJqRsQb-s", "28": "jBr539_rLms", "29": "kvtpQtTjvH4", "30": "HzM8Dj-Bhok"};
 const CLIPS=[["الإعلان الثاني للحلقة 30 مترجم", "ترجمة فصحى كاملة: أراس أخوك", "https://drive.google.com/drive/folders/1k7D9BFLYFkR21gzrEsIXX-HtDwVNH15R", "assets/clips/c1.jpg"], ["تحدي ترتيب الأكل مع الطاقم 1", "الطاقم كله يقيّم الأكل من 1 إلى 10", "https://drive.google.com/drive/folders/1a1-LZW6xiwz4Px1DlNx8nsw2p8lT6HCc", "assets/clips/c2.jpg"], ["تحدي ترتيب الأكل مع الطاقم 2", "المانتي والتشي كفتة والحكم النهائي", "https://drive.google.com/drive/folders/1a1-LZW6xiwz4Px1DlNx8nsw2p8lT6HCc", "assets/clips/c3.jpg"], ["عيد ميلاد سيلا مع الطاقم", "احتفال الطاقم كله بسيلا", "https://drive.google.com/drive/folders/1a1-LZW6xiwz4Px1DlNx8nsw2p8lT6HCc", "assets/clips/c4.jpg"], ["الطاقم يغني في السيارة", "غناء وضحك جماعي في الكواليس", "https://drive.google.com/drive/folders/1a1-LZW6xiwz4Px1DlNx8nsw2p8lT6HCc", "assets/clips/c5.jpg"], ["مقلب السحر وانتقام ليلى", "مقابلة جيرين أيرك مترجمة بالكامل", "https://drive.google.com/drive/folders/1ue9mXFwASsSPkdv3TZKKJs66okht93A7", "assets/clips/c6.jpg"], ["أسئلة سريعة مع تيومان", "مقابلة آتا ياشات مترجمة", "https://drive.google.com/drive/folders/1ue9mXFwASsSPkdv3TZKKJs66okht93A7", "assets/clips/c7.jpg"]];
-const EMBED={"1": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e01/?serv=0", "2": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e02/?serv=0", "3": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e03/?serv=0", "4": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e04/?serv=0", "5": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e05/?serv=0", "6": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e06/?serv=0", "7": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e07/?serv=0", "8": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e08/?serv=0", "9": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e09/?serv=0", "10": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e10/?serv=0", "11": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e11/?serv=0", "12": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e12/?serv=0", "13": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e13/?serv=0", "14": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e14/?serv=0", "15": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e15/?serv=0", "16": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e16/?serv=0", "17": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e17/?serv=0", "18": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e18/?serv=0", "19": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e19/?serv=0", "20": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e20/?serv=0", "21": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e21/?serv=0", "22": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e22/?serv=0", "23": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e23/?serv=0", "24": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e24/?serv=0", "25": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e25/?serv=0", "26": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e26/?serv=0", "27": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e27/?serv=0", "28": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e28/?serv=0", "29": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e29/?serv=0", "30": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e30/?serv=0"};
+const EMBED={"1": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e01/?serv=0", "2": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e02/?serv=0", "3": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e03/?serv=0", "4": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e04/?serv=0", "5": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e05/?serv=0", "6": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e06/?serv=0", "7": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e07/?serv=0", "8": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e08/?serv=0", "9": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e09/?serv=0", "10": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e10/?serv=0", "11": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e11/?serv=0", "12": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e12/?serv=0", "13": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e13/?serv=0", "14": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e14/?serv=0", "15": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e15/?serv=0", "16": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e16/?serv=0", "17": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e17/?serv=0", "18": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e18/?serv=0", "19": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e19/?serv=0", "20": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e20/?serv=0", "21": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e21/?serv=0", "22": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e22/?serv=0", "23": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e23/?serv=0", "24": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e24/?serv=0", "25": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e25/?serv=0", "26": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e26/?serv=0", "27": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e27/?serv=0", "28": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e28/?serv=0", "29": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e29/?serv=0", "30": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e30/?serv=0", "31": "https://w.anaplayer.online/albaplayer/daha-17-2026-s01e31/?serv=0"};
 const SERIES=(window.SERIES&&(window.SERIES.episodes||window.SERIES))||[];
 const DUB={};SERIES.forEach(function(e){if(!e)return;var k=(e.number!=null?e.number:e.n);if(k!=null)DUB[Number(k)]=e});
 const DUB_MAX=150;
@@ -110,18 +110,22 @@ function poster(n){return POSTERS[n]}
 function posterSm(n){return 'assets/posters/'+n+'.jpg'}
 function renderEps(){
  const q=document.getElementById('q').value.trim();let h='';
- for(let i=1;i<=30;i++){if(q&&!String(i).includes(q))continue;
- h+=`<div class="card glass" data-ep="${i}" role="button" tabindex="0"><img class="bg" src="${posterSm(i)}" alt="بوستر الحلقة ${i}" loading="lazy"><div class="num">${i}</div><b>الحلقة ${i}</b><p>${i===30?'الأحد 20 ديسمبر':'إعلان الحلقة الرسمي'}</p></div>`}
+ for(let i=1;i<=31;i++){if(q&&!String(i).includes(q))continue;
+ const art = i<=30 ? posterSm(i) : 'assets/bg/hero.jpg';
+ const sub = i===31 ? 'النسخة التركية — بدون دبلجة' : (i===30?'الأحد 20 ديسمبر':'إعلان الحلقة الرسمي');
+ h+=`<div class="card glass" data-ep="${i}" role="button" tabindex="0"><img class="bg" src="${art}" alt="بوستر الحلقة ${i}" loading="lazy"><div class="num">${i}</div><b>الحلقة ${i}</b><p>${sub}</p></div>`}
  document.getElementById('epGrid').innerHTML=h||'<p>لا توجد نتائج</p>';
 }
 renderEps();
 function openEp(n){curEp=n;show('epPage');
- document.getElementById('epTitle').textContent='الحلقة '+n+' من مسلسل ما زلت في 17';
- document.getElementById('epPoster').src=poster(n);
+ document.getElementById('epTitle').textContent=n===31?'الحلقة 31 — النسخة التركية':'الحلقة '+n+' من مسلسل ما زلت في 17';
+ document.getElementById('epPoster').src=n<=30?poster(n):'assets/bg/hero.jpg';
  document.getElementById('epNum').textContent=n;
  document.getElementById('mEp').textContent=n;
+ const kind=document.querySelector('#epPage .u-gold');
+ if(kind) kind.textContent=n===31?'النسخة التركية بالترجمة العربية — مش المدبلجة':'إعلان الحلقة الرسمي من Kanal D';
  document.getElementById('prevEp').style.visibility=n>1?'visible':'hidden';
- document.getElementById('nextEp').style.visibility=n<30?'visible':'hidden';
+ document.getElementById('nextEp').style.visibility=n<31?'visible':'hidden';
  const list=sourcesFor(n);
  const sw=document.getElementById('epServers');
  const pw=document.getElementById('epPlayer');
@@ -136,8 +140,17 @@ function openEp(n){curEp=n;show('epPage');
    pw.style.display='none';pw.innerHTML='';
    document.getElementById('epFallback').innerHTML='<span>الحلقة الكاملة مش مرفوعة على الموقع لسه. الإعلان الرسمي تحت.</span>';
  }
- document.getElementById('epTrailer').innerHTML=`<iframe src="https://www.youtube.com/embed/${EPS[n]}" title="إعلان الحلقة ${n} الرسمي" loading="lazy" sandbox="allow-scripts allow-same-origin allow-presentation" allow="encrypted-media; picture-in-picture; fullscreen"></iframe>`;
- document.getElementById('epInfo').textContent=n===30
+ const trTitle=document.querySelector('#epPage .pfsub');
+ if(EPS[n]){
+  document.getElementById('epTrailer').innerHTML=`<iframe src="https://www.youtube.com/embed/${EPS[n]}" title="إعلان الحلقة ${n} الرسمي" loading="lazy" sandbox="allow-scripts allow-same-origin allow-presentation" allow="encrypted-media; picture-in-picture; fullscreen"></iframe>`;
+  if(trTitle) trTitle.style.display='';
+ }else{
+  document.getElementById('epTrailer').innerHTML='';
+  if(trTitle) trTitle.style.display='none';
+ }
+ document.getElementById('epInfo').textContent=n===31
+  ?'الحلقة 31 هي الحلقة الأخيرة من الموسم، عُرضت على Kanal D يوم الأحد 27 ديسمبر 2026. النسخة المدبلجة بالعربية لسه ما نزلتش على أي موقع، وهنضيفها هنا أول ما تنزل.'
+  :n===30
   ?'شبنم تقول لتيومان: أراس أخوك، وأراس يهدد عائلة أكايا بالماضي. العرض الأحد 7 مساءً القاهرة و8 مساءً السعودية. هذا إعلان الحلقة الرسمي من Kanal D.'
   :'هذا إعلان الحلقة '+n+' الرسمي من Kanal D، وتجد مقاطعها المترجمة وكواليسها ونظرياتها في أسرار بودروم وصفحتنا على فيسبوك.';
  window.scrollTo({top:0,behavior:'smooth'});
